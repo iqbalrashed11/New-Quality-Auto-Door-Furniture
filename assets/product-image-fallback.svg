@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Furniture and door">
+  <rect width="640" height="360" rx="24" fill="#fce4ec"/>
+  <g fill="none" stroke="#9b4d62" stroke-linecap="round" stroke-linejoin="round" stroke-width="14">
+    <path d="M170 220v-58a28 28 0 0 1 56 0v30h188v-30a28 28 0 0 1 56 0v58"/>
+    <path d="M140 214h360v76H140zM180 290v28m280-28v28M226 192v-42h148v42"/>
+    <path d="M518 82h54v132h-54zM540 148h1"/>
+  </g>
+</svg>
